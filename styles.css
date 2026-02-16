@@ -1,3 +1,38 @@
+:root {
+  /* ===== COLOR SCHEME ===== */
+  --primary-color: #1a237e;
+  --secondary-color: #ff0000;
+  --text-color: #333;
+  --background-color: #ffffff;
+  --border-color: #d1d5db;
+  --hover-color: #9abde0;
+
+  /* quote colors */
+  --quote-bg: #fffbeb;
+  --quote-border: #f59e0b;
+  --quote-text: #92400e;
+
+  /* table colors */
+  /* var(--primary-text) */
+  --table-header-bg: #e5e7eb;
+  --table-row-hover: #e5e7eb;
+  --table-row-even: #f9fafb;
+
+  /* ===== FONT SIZES ===== */
+  --heading-xl: clamp(1.5rem, 5vw, 2.5rem);
+  --heading-lg: clamp(1.35rem, 4vw, 2rem);
+  --heading-md: clamp(1.1rem, 3vw, 1.5rem);
+  --heading-sm: clamp(1.05rem, 2.5vw, 1.3rem);
+
+  --text-lg: clamp(0.95rem, 1.5vw, 1.1rem);
+  --text-md: 1rem;
+  --text-sm: 0.85rem;
+
+  /* ===== FONT FAMILY ===== */
+  --font-main: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
 * {
   margin: 0;
   padding: 0;
@@ -10,7 +45,16 @@ body {
   color: #333;
   background-color: #ffffff;
   padding: 0 1rem;
+  display: flex;
+  
 }
+.left-section-main{
+  width: 30%;
+}
+.right-section-main{
+  width: 70%;
+}
+
 
 .site-header {
   background-color: #ffffff;
@@ -19,11 +63,14 @@ body {
   margin: 0 auto;
   padding: 1.5rem 1rem;
   border-bottom: 2px solid #1a237e;
+  position: fixed;
+  width: 100%;
 }
 
 .site-title {
   font-size: clamp(1.5rem, 5vw, 2.5rem);
   font-weight: bold;
+  
   margin: 0;
   color: #1a237e;
 }
@@ -265,16 +312,17 @@ body {
 
 .introduction-section,
 .vision-section,
-.mission-section,
-.focus-areas-section,
+.vmf,
 .objectives-section,
 .survey-section,
 .implementation-section,
 .future-plan-section,
 .gallery-section {
+  margin-top: 120px;
   padding-left: 0;
   padding-right: 0;
 }
+
 
 .gallery-container {
   display: grid;
@@ -477,4 +525,44 @@ body {
   .objectives-list {
     margin-left: 1rem;
   }
+}
+
+.sidebar {
+  padding: 20px 20px;
+ position: fixed;
+  transform: translateY(0);
+    left: 70px;
+    width: 220px;
+    margin-top: 20px;
+    background-color: rgb(245,245,245);
+}
+
+.sidebar a {
+  display: flex;
+  font-size: 12px;
+    color: rgb(6, 6, 6);
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    color:red;
+}
+
+.sidebar a.active {
+  color: #6096cc;
+/*   font-weight: bold; */
+/*   border-left: 4px solid #9abde0; */
+}
+
+
+.main-content {
+    padding: 20px;
+}
+
+.layout {
+  display: flex;
+  flex-direction: row; 
+  flex-wrap: nowrap;
+  justify-content: space-around;
 }
